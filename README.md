@@ -17,7 +17,6 @@ Whether you're a beginner or an advanced practitioner, this list provides the be
 - [🗂️ Repositories](#️-repositories)
 - [🗺️ Guides](#️-guides)
 - [🧑‍🏫 Courses](#-courses)
-- [📁 Folder Structure](#-folder-structure)
 - [🤝 Contributing](#-contributing)
 - [📜 License](#-license)
 
@@ -48,6 +47,17 @@ Whether you're a beginner or an advanced practitioner, this list provides the be
 
 8. **Philo Agents — Playlist**  
    https://www.youtube.com/playlist?list=PLacQJwuclt_sV-tfZmpT1Ov6jldHl30NR
+
+9. **Complete n8n Masterclass: Build Al Agents & Automate Workflows (Zero to Hero) - By Mayank Aggarwal**
+    https://www.youtube.com/watch?v=DkV7ztrhLh8
+
+11. **What is n8n in Hindi. Fastest and easiest self deployment too - By Chai aur Code**
+
+    https://www.youtube.com/watch?v=tysDxjfgLMg
+
+12. **MCP for beginners | Integration with AI Agents | Practical with visual - By Mayank Aggarwal**
+
+    https://www.youtube.com/watch?v=kFcb9861yg0
 
 ---
 
